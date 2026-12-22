@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+.pg*
+test-results
+playwright-report
+public/pdf.worker.min.mjs
+next-env.d.ts

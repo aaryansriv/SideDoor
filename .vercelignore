@@ -1,0 +1,9 @@
+.pg*
+.env*
+*.log
+test-results
+playwright-report
+.git
+.next
+node_modules
+AGENTS.md

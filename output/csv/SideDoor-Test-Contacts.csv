@@ -1,0 +1,41 @@
+company,contact_name,contact_title,email,website,location,target_role,opportunity
+Atlas Labs,Raj Mehta,Recruiter,raj.mehta@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Anjali Rao,HR Manager,anjali.rao@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Kiran Das,Recruiter,kiran.das@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Sara Khan,HR Manager,sara.khan@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Kabir Roy,Recruiter,kabir.roy@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Simran Paul,HR Manager,simran.paul@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Sam Shah,Recruiter,sam.shah@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Leena Patel,HR Manager,leena.patel@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Maya Joshi,Recruiter,maya.joshi@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Neel Singh,HR Manager,neel.singh@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Aditi Kapoor,Software Engineer,aditi.kapoor@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Dev Gupta,Engineering Manager,dev.gupta@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Arjun Nair,Software Engineer,arjun.nair@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Rina Jain,Engineering Manager,rina.jain@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Sahil Sharma,Software Engineer,sahil.sharma@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Zoya Verma,Engineering Manager,zoya.verma@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Nisha Bose,Software Engineer,nisha.bose@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Ravi Dutta,Engineering Manager,ravi.dutta@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Vikram Arun,Software Engineer,vikram.arun@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Ankit Malhotra,Engineering Manager,ankit.malhotra@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Neha Iyer,Software Engineer,neha.iyer@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Mohit Jha,Engineering Manager,mohit.jha@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Isha Yadav,Software Engineer,isha.yadav@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Pranav Sen,Engineering Manager,pranav.sen@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Seema Arora,Software Engineer,seema.arora@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Anil Ghosh,Engineering Manager,anil.ghosh@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Yash Bhat,Software Engineer,yash.bhat@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Anika Devi,Engineering Manager,anika.devi@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Meera Lal,Software Engineer,meera.lal@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Atlas Labs,Siddharth Soni,Engineering Manager,siddharth.soni@atlas.example,https://atlas.example,Noida,Software Engineer,full-time
+Cedar Signal,Leena Das,Recruiter,leena.das@cedarsignal.example,https://cedarsignal.example,Gurugram,Data Engineer,full-time
+Cedar Signal,Tara Jain,HR Manager,tara.jain@cedarsignal.example,https://cedarsignal.example,Gurugram,Data Engineer,full-time
+Cedar Signal,Joel Shah,Software Engineer,joel.shah@cedarsignal.example,https://cedarsignal.example,Gurugram,Data Engineer,full-time
+Cedar Signal,Aman Roy,Engineering Manager,aman.roy@cedarsignal.example,https://cedarsignal.example,Gurugram,Data Engineer,full-time
+Cedar Signal,Maya Gill,Co-founder,maya.gill@cedarsignal.example,https://cedarsignal.example,Gurugram,Data Engineer,full-time
+Quartz Index,Nina Bose,Recruiter,nina.bose@quartzindex.example,https://quartzindex.example,Bengaluru,AI Engineer,internship
+Quartz Index,Kabir Lal,HR Manager,kabir.lal@quartzindex.example,https://quartzindex.example,Bengaluru,AI Engineer,internship
+Quartz Index,Arun Sen,Software Engineer,arun.sen@quartzindex.example,https://quartzindex.example,Bengaluru,AI Engineer,internship
+Quartz Index,Asha Rao,Engineering Manager,asha.rao@quartzindex.example,https://quartzindex.example,Bengaluru,AI Engineer,internship
+Quartz Index,Dev Malik,Co-founder,dev.malik@quartzindex.example,https://quartzindex.example,Bengaluru,AI Engineer,internship

@@ -1,0 +1,4 @@
+company,location,website,hr_name,hr_email,tech_name,tech_title,tech_email,target_role,opportunity,source_url,notes
+Example Labs,Noida,https://example.com,Riya,hr@example.com,Dev,CTO,dev@example.com,Software Engineer,full-time,,Prefer backend
+Example Data,Gurugram,https://example.org,,careers@example.org,,,,Data Engineer,internship,,
+Example Works,Greater Noida,,,,,,,AI Engineer,either,,
